@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:grid;
+            place-content: center;
+            padding: 40px;
+            background-color: rgb(227, 227, 227);
+        }
+        .container{
+            width:1100px;
+            height:900px;
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(11,1fr);
+            gap:10px;
+        }
+        .box-1{
+            background-color: hsl(31, 66%, 93%);
+            grid-column: 1/2;
+            grid-row: 1/5;
+            border-radius: 10px;
+            padding: 20px;
+            
+        }
+        .box-2{
+            background-color:  hsl(256, 67%, 59%);
+            display:grid;
+            grid-column: 2/4;
+            grid-row: 1/4;
+            border-radius: 10px;
+            padding: 20px;
+            color:white;
+            display:flex;
+            text-align: center;
+            justify-content: center;
+            align-items:center;
+            flex-direction: column;
+        }
+        .box-3{
+            background-color: hsl(254, 88%, 90%);
+            grid-column: 4/5;
+            grid-row: 1/7;
+            border-radius: 10px;
+            padding: 20px;
+            overflow: hidden;
+        }
+        .box-4{
+            background-color: hsl(39, 100%, 71%);
+            grid-column: 1/2;
+            grid-row: 5/10;
+            border-radius: 10px;
+            padding: 20px; 
+        }
+        .box-5{
+            background-color: hsl(0, 0%, 100%);
+            grid-column: 2/3;
+            grid-row: 4/7;
+            border-radius: 10px;
+            padding: 20px; 
+            overflow: hidden;
+        }
+        .box-6{
+            background-color: hsl(39, 100%, 71%);
+            grid-column: 3/4;
+            grid-row: 4/7;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .box-7{
+            background-color: hsl(0, 0%, 100%);
+            grid-column: 2/3;
+            grid-row: 7/10;
+            border-radius: 10px;
+            padding: 30px;
+        }
+        .box-8{
+            background-color: hsl(256, 67%, 59%);
+            grid-column: 3/5;
+            grid-row: 7/10;
+            border-radius: 10px;
+            padding: 20px;
+            display:flex;
+            text-align: center;
+            justify-content: center;
+            align-items:center;
+            flex-direction:row;
+            color:white
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box-1">
+            <h1>Create and schedule content <cite class="color-text">quicker.</h1>
+                <img src="assets/images/illustration-create-post.webp" width="190px">
+        </div>
+        <div class="box-2">
+            <h1>Social Media 10x <cite>Faster</cite> with AI</h1>
+            <img src="assets/images/illustration-five-stars.webp" width="200px">
+            <p>Over 4,000 5-stars reviews</p>
+        </div>
+        <div class="box-3">
+            <h1>Schedule to social media</h1>
+            <img src="assets/images/illustration-schedule-posts.webp" width="280px">
+            <p>Optimize post timings to publish content at the perfect
+          time for <br />your audience.</p>
+        </div>
+        <div class="box-4">
+            <h1>Write your content using AI.</h1>
+            <img src="assets/images/illustration-ai-content.webp" width="200px">
+        </div>
+        <div class="box-5">
+            <img src="assets/images/illustration-multiple-platforms.webp"width="300px">
+             <h2>Manage multiple accounts and platform</h2>
+        </div>
+        <div class="box-6">
+            <h3>Maintain a consistent posting schedule.</h3>
+            <img src="assets/images/illustration-consistent-schedule.webp" width="150px">
+        </div>
+        <div class="box-7">
+            <h1>>56%</h1>
+            <span>faster audience growth</span>
+            <img src="assets/images/illustration-audience-growth.webp" width="150px">
+        </div>
+        <div class="box-8">
+            <img src="assets/images/illustration-grow-followers.webp" width="200px">
+            <h1>Grow followers with non-stop content</h1>
+        </div>
+    </div>
+</body>
+</html>
